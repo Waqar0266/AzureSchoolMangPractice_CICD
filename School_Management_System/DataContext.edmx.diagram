@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="10d464624c7a40d6ab8de161e6b885cd" Name="Diagram1" ZoomLevel="88">
+        <EntityTypeShape EntityType="SchoolManagementSystemModel.asset" Width="1.5" PointX="0.75" PointY="4.75" />
+        <EntityTypeShape EntityType="SchoolManagementSystemModel.class" Width="1.5" PointX="0.75" PointY="9.125" />
+        <EntityTypeShape EntityType="SchoolManagementSystemModel.exam" Width="1.5" PointX="5.75" PointY="0.75" />
+        <EntityTypeShape EntityType="SchoolManagementSystemModel.expense" Width="1.5" PointX="5.75" PointY="3.75" />
+        <EntityTypeShape EntityType="SchoolManagementSystemModel.fee" Width="1.5" PointX="3" PointY="9.25" />
+        <AssociationConnector Association="SchoolManagementSystemModel.FK__fee__class_id__20C1E124" />
+        <EntityTypeShape EntityType="SchoolManagementSystemModel.notice" Width="1.5" PointX="7.75" PointY="0.75" />
+        <EntityTypeShape EntityType="SchoolManagementSystemModel.Operator" Width="1.5" PointX="3" PointY="1" />
+        <EntityTypeShape EntityType="SchoolManagementSystemModel.paper" Width="1.5" PointX="5.25" PointY="15.75" />
+        <AssociationConnector Association="SchoolManagementSystemModel.FK__paper__cls_id__29572725" />
+        <EntityTypeShape EntityType="SchoolManagementSystemModel.parent" Width="1.5" PointX="3.75" PointY="5.5" />
+        <EntityTypeShape EntityType="SchoolManagementSystemModel.role" Width="1.5" PointX="0.75" PointY="1.25" />
+        <AssociationConnector Association="SchoolManagementSystemModel.FK__Operator__role_i__412EB0B6" />
+        <EntityTypeShape EntityType="SchoolManagementSystemModel.salary" Width="1.5" PointX="8.25" PointY="20.375" />
+        <EntityTypeShape EntityType="SchoolManagementSystemModel.staff_attendance" Width="1.5" PointX="8.25" PointY="24" />
+        <EntityTypeShape EntityType="SchoolManagementSystemModel.student" Width="1.5" PointX="6" PointY="8.875" />
+        <AssociationConnector Association="SchoolManagementSystemModel.fk_class_id" />
+        <AssociationConnector Association="SchoolManagementSystemModel.FK__fee__student_id__21B6055D" />
+        <AssociationConnector Association="SchoolManagementSystemModel.fk_parent_id" />
+        <EntityTypeShape EntityType="SchoolManagementSystemModel.student_attendance" Width="1.5" PointX="8.25" PointY="9.75" />
+        <AssociationConnector Association="SchoolManagementSystemModel.FK__student_a__cls_i__182C9B23" />
+        <AssociationConnector Association="SchoolManagementSystemModel.fk_student_id" />
+        <EntityTypeShape EntityType="SchoolManagementSystemModel.subject" Width="1.5" PointX="3" PointY="22.75" />
+        <AssociationConnector Association="SchoolManagementSystemModel.FK__subject__class_i__267ABA7A" />
+        <AssociationConnector Association="SchoolManagementSystemModel.FK__paper__sub_id__2B3F6F97" />
+        <EntityTypeShape EntityType="SchoolManagementSystemModel.teacher" Width="1.5" PointX="6" PointY="20" />
+        <AssociationConnector Association="SchoolManagementSystemModel.FK__paper__t_id__2A4B4B5E" />
+        <AssociationConnector Association="SchoolManagementSystemModel.FK__salary__t_id__35BCFE0A" />
+        <AssociationConnector Association="SchoolManagementSystemModel.FK__staff_atte__t_id__38996AB5" />
+        <EntityTypeShape EntityType="SchoolManagementSystemModel.test" Width="1.5" PointX="8.25" PointY="15.5" />
+        <AssociationConnector Association="SchoolManagementSystemModel.FK__test__cls_id__2F10007B" />
+        <AssociationConnector Association="SchoolManagementSystemModel.FK__test__sub_id__2E1BDC42" />
+        <AssociationConnector Association="SchoolManagementSystemModel.FK_test_teacher_id" />
+        <AssociationConnector Association="SchoolManagementSystemModel.FK_test_teacher_id1" />
+        <EntityTypeShape EntityType="SchoolManagementSystemModel.test_result" Width="1.5" PointX="10.5" PointY="12.375" />
+        <AssociationConnector Association="SchoolManagementSystemModel.FK_test_result_class" />
+        <AssociationConnector Association="SchoolManagementSystemModel.FK_test_result_student" />
+        <AssociationConnector Association="SchoolManagementSystemModel.FK_TestResult_test" />
+        <AssociationConnector Association="SchoolManagementSystemModel.FK_test_result_test" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
